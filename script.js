@@ -6,7 +6,7 @@ const heartsBg = document.getElementById("hearts-bg");
 /* =========================
    STATE + MEMORY
 ========================= */
-let hugs = Number(localStorage.getItem("teddy-hugs")) || 0;
+let hugs = 0;
 let pressTimer = null;
 let isLongHug = false;
 
