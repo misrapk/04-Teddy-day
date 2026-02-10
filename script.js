@@ -56,7 +56,6 @@ function shortHug() {
   if (isLongHug) return;
 
   hugs++;
-  localStorage.setItem("teddy-hugs", hugs);
 
   updateTeddyFace();
 
